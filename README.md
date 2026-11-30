@@ -53,4 +53,4 @@
 
 Kanye quote of the day
 ---
-I&#39;m nice at ping pong
+My dad got me a drone for Christmas
