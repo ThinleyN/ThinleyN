@@ -53,4 +53,4 @@
 
 Kanye quote of the day
 ---
-We are here to complete the revolution. We are building the future
+I don&#39;t expect to be understood at all.
