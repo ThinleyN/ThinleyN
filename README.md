@@ -53,4 +53,4 @@
 
 Kanye quote of the day
 ---
-I don&#39;t expect to be understood at all.
+Two years ago we had 50 million people subscribed to music streaming services around the world. Today we have 400 million.
