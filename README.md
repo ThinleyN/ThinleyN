@@ -53,4 +53,4 @@
 
 Kanye quote of the day
 ---
-We will cure hunger
+Burn that excel spread sheet
