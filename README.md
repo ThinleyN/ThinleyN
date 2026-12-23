@@ -53,4 +53,4 @@
 
 Kanye quote of the day
 ---
-Burn that excel spread sheet
+I wish I had a friend like me
