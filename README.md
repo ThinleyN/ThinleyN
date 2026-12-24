@@ -53,4 +53,4 @@
 
 Kanye quote of the day
 ---
-I wish I had a friend like me
+We must and will cure homelessness and hunger. We have the capability as a species
