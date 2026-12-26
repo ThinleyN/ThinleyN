@@ -53,4 +53,4 @@
 
 Kanye quote of the day
 ---
-I care. I care about everything. Sometimes not giving a f#%k is caring the most.
+Culture is the most powerful force in humanity under God
