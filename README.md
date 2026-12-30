@@ -53,4 +53,4 @@
 
 Kanye quote of the day
 ---
-Buy property
+I spoke to Dave Chapelle for two hours this morning. He is our modern day Socrates
